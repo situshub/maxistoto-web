@@ -1,0 +1,155 @@
+{
+  "title": "MAXISTOTO Verifikasi KYC 2026 — Panduan Dokumen, Upload & Waktu Review",
+  "description": "Panduan lengkap verifikasi KYC di MAXISTOTO. Pelajari dokumen yang diperlukan, cara upload, estimasi waktu review, dan tips agar proses berjalan lancar.",
+  "keywords": "MAXISTOTO verifikasi KYC, upload dokumen MAXISTOTO, proses KYC MAXISTOTO, verifikasi identitas, waktu review KYC",
+  "h1": "MAXISTOTO — Panduan Verifikasi KYC: Dokumen, Upload, dan Waktu Review",
+  "subtitle": "Proses verifikasi identitas yang cepat dan aman untuk melindungi akun member",
+  "color": "#f59e0b",
+  "font": "Space Grotesk",
+  "sections": [
+    {
+      "h2": "Pentingnya Verifikasi KYC di MAXISTOTO",
+      "h3": "Kepatuhan Regulasi dan Perlindungan Member",
+      "paragraphs": [
+        "Verifikasi KYC (Know Your Customer) merupakan prosedur standar yang diterapkan oleh MAXISTOTO untuk memastikan keamanan setiap akun member. Proses ini bertujuan untuk mencegah penyalahgunaan identitas, pencucian uang, dan aktivitas ilegal lainnya yang dapat merugikan seluruh ekosistem platform.",
+        "Sebagaimana dijelaskan dalam artikel <a href='https://en.wikipedia.org/wiki/Know_your_customer' target='_blank'>Know Your Customer</a> di Wikipedia, KYC adalah proses verifikasi identitas pelanggan yang menjadi standar internasional di industri keuangan dan layanan digital. Penerapan KYC menunjukkan komitmen platform terhadap kepatuhan regulasi dan perlindungan konsumen.",
+        "Bagi member, proses KYC memberikan jaminan bahwa akun mereka terlindungi dari akses tidak sah. Setelah verifikasi selesai, member dapat menikmati seluruh fitur platform tanpa batasan, termasuk proses penarikan dana yang lebih cepat dan limit transaksi yang lebih tinggi."
+      ],
+      "list": [
+        "Mencegah pencurian identitas dan penipuan",
+        "Memenuhi standar regulasi internasional",
+        "Mempercepat proses penarikan dana",
+        "Membuka akses penuh ke seluruh fitur platform",
+        "Meningkatkan limit transaksi harian"
+      ],
+      "ordered": [],
+      "table": null
+    },
+    {
+      "h2": "Dokumen yang Diperlukan untuk Verifikasi",
+      "h3": "Persyaratan Lengkap dan Format yang Diterima",
+      "paragraphs": [
+        "Proses verifikasi membutuhkan beberapa dokumen yang harus disiapkan sebelum memulai pengajuan. Pastikan seluruh dokumen masih berlaku dan informasi yang tercantum sesuai dengan data yang digunakan saat pendaftaran akun. Ketidaksesuaian data akan memperlambat proses review.",
+        "Dokumen identitas utama yang diterima meliputi Kartu Tanda Penduduk elektronik, paspor yang masih berlaku, atau Surat Izin Mengemudi. Untuk verifikasi alamat, member dapat menggunakan tagihan utilitas terbaru, rekening koran bank, atau surat keterangan domisili yang diterbitkan dalam tiga bulan terakhir.",
+        "Selain dokumen identitas dan alamat, verifikasi metode pembayaran juga diperlukan. Member perlu mengunggah foto atau tangkapan layar dari rekening bank atau e-wallet yang terdaftar, memastikan nama pemilik rekening sesuai dengan identitas yang diverifikasi."
+      ],
+      "list": [],
+      "ordered": [
+        "Siapkan KTP elektronik, paspor, atau SIM yang masih berlaku",
+        "Siapkan bukti alamat berupa tagihan atau rekening koran terbaru",
+        "Ambil foto selfie sambil memegang dokumen identitas",
+        "Siapkan tangkapan layar rekening bank atau e-wallet",
+        "Pastikan seluruh nama di dokumen konsisten dengan data akun"
+      ],
+      "table": null
+    },
+    {
+      "h2": "Langkah-Langkah Proses Upload Dokumen",
+      "paragraphs": [
+        "Proses upload dokumen dirancang agar sesederhana mungkin dan dapat diselesaikan dalam beberapa menit saja. Setelah masuk ke akun, navigasikan ke menu Pengaturan kemudian pilih submenu Verifikasi Identitas. Sistem akan menampilkan daftar dokumen yang perlu diunggah beserta petunjuk format yang diterima.",
+        "Setiap dokumen harus diunggah dalam format gambar JPG, PNG, atau PDF dengan ukuran maksimal lima megabyte per file. Pastikan foto dokumen diambil dalam kondisi pencahayaan yang baik, tidak buram, dan seluruh informasi terbaca dengan jelas. Sudut pengambilan foto harus memperlihatkan keseluruhan dokumen tanpa terpotong.",
+        "Untuk foto selfie verifikasi, member diminta mengambil foto diri sambil memegang dokumen identitas di samping wajah. Wajah dan dokumen harus terlihat jelas dalam satu frame. Fitur kamera bawaan dalam aplikasi platform dapat digunakan untuk memastikan kualitas foto memenuhi standar yang ditetapkan.",
+        "Setelah seluruh dokumen berhasil diunggah, sistem akan memberikan notifikasi konfirmasi dan menampilkan estimasi waktu penyelesaian review. Member dapat memantau status verifikasi secara real-time melalui dashboard akun."
+      ],
+      "list": [
+        "Format file yang diterima: JPG, PNG, PDF",
+        "Ukuran maksimal per file: 5 MB",
+        "Foto harus jelas, tidak buram, pencahayaan cukup",
+        "Seluruh informasi dokumen harus terbaca tanpa terpotong"
+      ],
+      "ordered": [],
+      "table": null
+    },
+    {
+      "h2": "Estimasi Waktu Review dan Status Tracking",
+      "paragraphs": [
+        "Waktu review verifikasi KYC bervariasi tergantung pada kelengkapan dan kejelasan dokumen yang diunggah serta volume pengajuan yang sedang diproses. Berikut adalah <a href='#perbandingan'>perbandingan</a> estimasi waktu untuk setiap tahap proses verifikasi berdasarkan data operasional terkini.",
+        "Tim verifikasi beroperasi sepanjang hari dengan sistem shift untuk memastikan pengajuan diproses secepat mungkin. Pada hari kerja normal, mayoritas pengajuan diselesaikan dalam waktu kurang dari enam jam. Selama periode puncak seperti akhir pekan atau hari libur nasional, waktu pemrosesan mungkin sedikit lebih lama namun tetap dalam batas yang wajar."
+      ],
+      "list": [],
+      "ordered": [],
+      "table": {
+        "headers": ["Tahap Verifikasi", "Waktu Normal", "Waktu Puncak", "Status di Dashboard"],
+        "rows": [
+          ["Upload Dokumen", "Instan", "Instan", "Dokumen Diterima"],
+          ["Review Identitas", "1-3 jam", "3-6 jam", "Sedang Ditinjau"],
+          ["Review Alamat", "1-2 jam", "2-4 jam", "Sedang Ditinjau"],
+          ["Review Pembayaran", "30 menit-1 jam", "1-2 jam", "Sedang Ditinjau"],
+          ["Verifikasi Selfie", "1-2 jam", "2-3 jam", "Sedang Ditinjau"],
+          ["Total Proses", "3-6 jam", "6-12 jam", "Terverifikasi"]
+        ]
+      }
+    },
+    {
+      "h2": "Alasan Umum Penolakan dan Cara Mengatasinya",
+      "paragraphs": [
+        "Meskipun proses verifikasi dirancang sesederhana mungkin, terkadang pengajuan ditolak karena alasan teknis yang dapat diperbaiki. Penyebab penolakan paling umum adalah kualitas foto yang buruk, di mana informasi pada dokumen tidak terbaca jelas karena pencahayaan kurang, foto buram, atau dokumen terpotong sebagian.",
+        "Alasan lain yang sering ditemui adalah ketidaksesuaian data antara dokumen yang diunggah dengan informasi yang dimasukkan saat pendaftaran. Misalnya, nama lengkap di KTP berbeda dengan nama yang terdaftar di akun, atau alamat di bukti domisili tidak sesuai dengan alamat yang tercantum di profil.",
+        "Jika pengajuan ditolak, member akan menerima notifikasi yang menjelaskan alasan penolakan secara spesifik beserta panduan perbaikan. Member dapat mengunggah ulang dokumen yang diperbaiki tanpa perlu mengulang seluruh proses dari awal. Lihat <a href='#faq'>FAQ</a> untuk pertanyaan lebih lanjut mengenai penolakan verifikasi."
+      ],
+      "list": [],
+      "ordered": [
+        "Periksa kualitas foto: pastikan jelas dan terang",
+        "Cocokkan nama di dokumen dengan data pendaftaran",
+        "Pastikan dokumen masih berlaku dan tidak kedaluwarsa",
+        "Gunakan dokumen asli, bukan fotokopi",
+        "Baca notifikasi penolakan untuk panduan spesifik"
+      ],
+      "table": null
+    },
+    {
+      "h2": "Keamanan Data Dokumen yang Diunggah",
+      "paragraphs": [
+        "Keamanan data pribadi member merupakan prioritas utama dalam setiap aspek operasional platform. Seluruh dokumen yang diunggah untuk proses verifikasi disimpan dalam server terenkripsi dengan standar AES-256, yang merupakan tingkat enkripsi tertinggi yang digunakan oleh institusi keuangan global.",
+        "Akses terhadap dokumen verifikasi dibatasi secara ketat dan hanya tersedia bagi tim verifikasi resmi yang telah menandatangani perjanjian kerahasiaan. Setiap akses ke dokumen dicatat dalam log audit yang tidak dapat dimanipulasi untuk memastikan akuntabilitas penuh.",
+        "Sesuai dengan kebijakan privasi, dokumen verifikasi yang tidak lagi diperlukan akan dihapus secara permanen dari sistem setelah periode retensi yang ditetapkan oleh regulasi. Member dapat mengajukan permohonan penghapusan data kapan saja dengan menghubungi tim layanan pelanggan."
+      ],
+      "list": [],
+      "ordered": [],
+      "table": null
+    },
+    {
+      "h2": "Tips Agar Verifikasi Berjalan Lancar",
+      "paragraphs": [
+        "Berdasarkan data operasional, pengajuan yang disiapkan dengan baik memiliki tingkat keberhasilan di atas sembilan puluh lima persen pada percobaan pertama. Berikut adalah beberapa tips praktis yang dapat membantu member menyelesaikan proses verifikasi tanpa hambatan.",
+        "Sebelum mengambil foto dokumen, pastikan area pengambilan gambar memiliki pencahayaan yang cukup dan permukaan yang rata. Hindari mengambil foto dokumen di atas permukaan yang reflektif atau berpola karena dapat mengganggu keterbacaan. Gunakan kamera belakang smartphone untuk kualitas yang lebih baik dibandingkan kamera depan.",
+        "Periksa kembali seluruh data profil akun sebelum memulai proses upload. Pastikan nama lengkap, tanggal lahir, dan alamat yang tercantum di profil sesuai persis dengan dokumen yang akan diunggah. Perbedaan sekecil apapun, termasuk ejaan atau penggunaan gelar, dapat menjadi alasan penolakan."
+      ],
+      "list": [
+        "Gunakan pencahayaan alami untuk foto dokumen terbaik",
+        "Letakkan dokumen di permukaan rata berwarna kontras",
+        "Gunakan kamera belakang smartphone untuk kualitas optimal",
+        "Periksa kesesuaian data profil sebelum upload",
+        "Siapkan seluruh dokumen sekaligus agar proses efisien"
+      ],
+      "ordered": [],
+      "table": null
+    }
+  ],
+  "faq": [
+    {
+      "q": "Berapa lama proses verifikasi KYC biasanya selesai?",
+      "a": "Pada hari kerja normal, proses verifikasi lengkap membutuhkan waktu 3-6 jam. Pada periode puncak atau hari libur, estimasi waktu bisa mencapai 6-12 jam."
+    },
+    {
+      "q": "Dokumen apa saja yang diterima untuk verifikasi identitas?",
+      "a": "Dokumen yang diterima meliputi KTP elektronik, paspor yang masih berlaku, atau Surat Izin Mengemudi. Dokumen harus asli dan masih dalam masa berlaku."
+    },
+    {
+      "q": "Apa yang terjadi jika verifikasi saya ditolak?",
+      "a": "Anda akan menerima notifikasi dengan alasan penolakan yang spesifik. Anda dapat memperbaiki dokumen sesuai panduan dan mengunggah ulang tanpa mengulang seluruh proses."
+    },
+    {
+      "q": "Apakah data dokumen saya aman?",
+      "a": "Seluruh dokumen disimpan dalam server terenkripsi AES-256 dengan akses terbatas hanya untuk tim verifikasi resmi. Setiap akses dicatat dalam log audit yang tidak dapat diubah."
+    },
+    {
+      "q": "Bisakah saya bermain sebelum verifikasi selesai?",
+      "a": "Ya, Anda dapat bermain dan melakukan deposit sebelum verifikasi selesai. Namun, proses penarikan dana memerlukan verifikasi KYC yang lengkap untuk memastikan keamanan transaksi."
+    },
+    {
+      "q": "Apakah verifikasi perlu diperbarui secara berkala?",
+      "a": "Verifikasi ulang diperlukan jika dokumen identitas kedaluwarsa atau jika ada perubahan data pribadi seperti nama atau alamat. Sistem akan memberikan notifikasi jika pembaruan diperlukan."
+    }
+  ]
+}

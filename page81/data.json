@@ -1,0 +1,146 @@
+{
+  "title": "MAXISTOTO Maintenance 2026 — Jadwal Downtime, Status Page & Informasi Pemeliharaan",
+  "description": "Informasi lengkap jadwal maintenance MAXISTOTO. Pantau status page real-time, jadwal downtime terencana, dan notifikasi pemeliharaan sistem platform.",
+  "keywords": "MAXISTOTO maintenance, jadwal downtime MAXISTOTO, status page MAXISTOTO, pemeliharaan sistem MAXISTOTO, info maintenance",
+  "h1": "MAXISTOTO — Maintenance: Jadwal Downtime, Status Page, dan Informasi Pemeliharaan",
+  "subtitle": "Transparansi penuh mengenai jadwal pemeliharaan dan status operasional platform secara real-time",
+  "color": "#ec4899",
+  "font": "Montserrat",
+  "sections": [
+    {
+      "h2": "Kebijakan Maintenance Terencana MAXISTOTO",
+      "h3": "Komitmen Uptime dan Transparansi",
+      "paragraphs": [
+        "MAXISTOTO berkomitmen menjaga ketersediaan layanan dengan target uptime 99.9 persen sepanjang tahun. Untuk mencapai target tersebut, pemeliharaan rutin yang terencana dilaksanakan secara berkala dengan dampak minimal terhadap aktivitas member. Setiap jadwal maintenance dikomunikasikan jauh-jauh hari agar member dapat mengatur sesi bermain mereka.",
+        "Konsep <a href='https://en.wikipedia.org/wiki/Planned_maintenance' target='_blank'>planned maintenance</a> merupakan praktik standar di industri teknologi untuk memastikan infrastruktur tetap dalam kondisi optimal. Pemeliharaan mencakup update software, patching keamanan, optimasi database, dan penggantian komponen hardware yang mendekati akhir masa pakai.",
+        "Berbeda dengan downtime tidak terencana yang terjadi akibat gangguan mendadak, maintenance terencana memberikan waktu kepada member untuk menyelesaikan sesi bermain mereka dan menarik dana jika diperlukan sebelum layanan dihentikan sementara. Transparansi dalam penjadwalan menjadi kunci kepercayaan member terhadap keandalan platform."
+      ],
+      "list": [
+        "Target uptime 99.9% per tahun kalender",
+        "Pemberitahuan maintenance minimal 48 jam sebelumnya",
+        "Maintenance rutin dijadwalkan di jam aktivitas terendah",
+        "Durasi maintenance rata-rata 30-60 menit",
+        "Status page real-time tersedia untuk monitoring"
+      ],
+      "ordered": [],
+      "table": null
+    },
+    {
+      "h2": "Jadwal Maintenance Rutin 2026",
+      "h3": "Kalender Pemeliharaan Terstruktur",
+      "paragraphs": [
+        "Maintenance rutin dilaksanakan pada hari Selasa minggu kedua dan keempat setiap bulan, dipilih berdasarkan analisis data trafik yang menunjukkan bahwa periode ini memiliki jumlah member aktif paling rendah. Jadwal ini dapat berubah jika ada kebutuhan darurat, namun perubahan akan selalu dikomunikasikan sebelumnya.",
+        "Berikut adalah jadwal dan estimasi dampak untuk berbagai jenis maintenance yang dilaksanakan sepanjang tahun."
+      ],
+      "list": [],
+      "ordered": [],
+      "table": {
+        "headers": ["Jenis Maintenance", "Frekuensi", "Waktu Pelaksanaan", "Estimasi Durasi", "Dampak"],
+        "rows": [
+          ["Server Update", "2x/bulan", "Selasa 03:00-04:00 WIB", "30-60 menit", "Layanan tidak tersedia"],
+          ["Database Optimization", "1x/bulan", "Selasa 03:00-03:30 WIB", "15-30 menit", "Loading lebih lambat"],
+          ["Security Patching", "Sesuai kebutuhan", "Bervariasi", "15-45 menit", "Layanan tidak tersedia"],
+          ["CDN Refresh", "1x/minggu", "Otomatis", "0 menit", "Tidak ada dampak"],
+          ["Backup System", "Harian", "02:00 WIB", "5-10 menit", "Tidak terasa"],
+          ["Major Upgrade", "1-2x/tahun", "Diumumkan khusus", "2-4 jam", "Layanan tidak tersedia"]
+        ]
+      }
+    },
+    {
+      "h2": "Status Page: Pantau Kondisi Platform Real-Time",
+      "paragraphs": [
+        "Status page merupakan halaman khusus yang menampilkan kondisi operasional seluruh komponen platform secara real-time. Halaman ini dapat diakses kapan saja untuk memeriksa apakah layanan berjalan normal atau sedang mengalami gangguan, baik yang terencana maupun tidak terencana.",
+        "Setiap komponen utama platform dipantau secara independen sehingga member dapat mengidentifikasi dengan tepat bagian mana yang mungkin mengalami masalah. Komponen yang dipantau meliputi server utama, sistem pembayaran, server permainan, API, dan layanan pelanggan.",
+        "Status page menggunakan sistem indikator warna yang intuitif. Hijau menandakan operasional normal, kuning menunjukkan performa terdegradasi, oranye berarti ada gangguan parsial, dan merah mengindikasikan gangguan mayor yang mempengaruhi layanan secara keseluruhan. Riwayat insiden selama 90 hari terakhir juga ditampilkan untuk transparansi penuh."
+      ],
+      "list": [
+        "Hijau: Operasional normal tanpa gangguan",
+        "Kuning: Performa sedikit terdegradasi",
+        "Oranye: Gangguan parsial pada komponen tertentu",
+        "Merah: Gangguan mayor yang mempengaruhi layanan utama"
+      ],
+      "ordered": [],
+      "table": null
+    },
+    {
+      "h2": "Notifikasi Maintenance untuk Member",
+      "paragraphs": [
+        "Platform menyediakan sistem notifikasi multi-channel untuk memastikan setiap member mendapatkan informasi maintenance tepat waktu. Notifikasi dikirimkan melalui beberapa saluran secara bersamaan agar tidak ada member yang terlewatkan, terutama mereka yang mungkin sedang dalam sesi bermain aktif.",
+        "Email notifikasi dikirimkan 48 jam sebelum maintenance terencana dengan informasi detail mengenai waktu mulai, estimasi durasi, dan komponen yang terpengaruh. Pengingat kedua dikirimkan 2 jam sebelum jadwal maintenance dimulai untuk member yang mungkin melewatkan notifikasi pertama.",
+        "Notifikasi in-app muncul sebagai banner informasi di halaman utama platform 24 jam sebelum maintenance. Banner ini menyertakan countdown timer yang menunjukkan waktu tersisa sebelum layanan dihentikan sementara. Member yang sedang bermain juga akan menerima pop-up pengingat 30 menit dan 5 menit sebelum downtime dimulai.",
+        "Kunjungi <a href='#faq'>FAQ</a> untuk mengetahui cara mengatur preferensi notifikasi maintenance sesuai kebutuhan Anda."
+      ],
+      "list": [],
+      "ordered": [
+        "T-48 jam: Email notifikasi dengan detail maintenance",
+        "T-24 jam: Banner in-app dengan countdown timer",
+        "T-2 jam: Email pengingat kedua",
+        "T-30 menit: Pop-up pengingat untuk member aktif",
+        "T-5 menit: Notifikasi final sebelum downtime",
+        "Selesai: Notifikasi layanan kembali normal"
+      ],
+      "table": null
+    },
+    {
+      "h2": "Prosedur Darurat dan Downtime Tidak Terencana",
+      "paragraphs": [
+        "Meskipun pemeliharaan terencana menjadi prioritas, situasi darurat yang memerlukan tindakan segera terkadang tidak dapat dihindari. Tim operasional standby 24 jam siap merespons insiden kritis dengan prosedur eskalasi yang terstruktur untuk meminimalkan dampak dan durasi gangguan.",
+        "Protokol respons insiden dimulai dengan deteksi otomatis melalui sistem monitoring yang memantau ribuan metrik secara real-time. Ketika anomali terdeteksi, tim on-call menerima alert dalam hitungan detik dan segera memulai proses diagnostik. Komunikasi awal ke member dikirimkan dalam waktu maksimal lima belas menit setelah insiden teridentifikasi.",
+        "Selama downtime tidak terencana, status page diperbarui secara berkala dengan informasi terkini mengenai penyebab gangguan, estimasi waktu pemulihan, dan langkah-langkah yang sedang dilakukan. Transparansi dalam situasi krisis menjadi kunci untuk mempertahankan kepercayaan member. Lihat <a href='#perbandingan'>perbandingan</a> jadwal di atas untuk detail maintenance rutin."
+      ],
+      "list": [
+        "Deteksi otomatis dalam hitungan detik",
+        "Alert ke tim on-call secara instan",
+        "Komunikasi awal ke member dalam 15 menit",
+        "Update status page setiap 15-30 menit",
+        "Post-mortem report untuk setiap insiden mayor"
+      ],
+      "ordered": [],
+      "table": null
+    },
+    {
+      "h2": "Dampak Maintenance terhadap Sesi Bermain Aktif",
+      "paragraphs": [
+        "Member yang sedang dalam sesi bermain aktif saat maintenance dimulai akan menerima perlindungan khusus untuk memastikan tidak ada kerugian finansial. Seluruh sesi permainan yang sedang berlangsung akan disimpan secara otomatis, dan taruhan yang belum selesai diproses akan dikembalikan sepenuhnya ke saldo akun.",
+        "Untuk permainan live yang melibatkan interaksi real-time, sistem akan memberikan waktu tambahan untuk menyelesaikan putaran terakhir sebelum koneksi diterminasi. Member disarankan untuk tidak memulai permainan baru dalam 15 menit terakhir sebelum jadwal maintenance untuk menghindari interupsi.",
+        "Setelah maintenance selesai dan layanan kembali normal, member dapat melanjutkan bermain seperti biasa. Saldo akun, riwayat transaksi, dan seluruh data pribadi tidak terpengaruh oleh proses maintenance karena disimpan di sistem terpisah yang tidak ikut dalam proses pemeliharaan."
+      ],
+      "list": [],
+      "ordered": [],
+      "table": null
+    },
+    {
+      "h2": "Metrik Performa dan Laporan Uptime",
+      "paragraphs": [
+        "Transparansi operasional diwujudkan melalui publikasi laporan uptime bulanan yang mencakup statistik ketersediaan layanan, jumlah insiden, rata-rata waktu pemulihan, dan tren performa dari waktu ke waktu. Laporan ini tersedia untuk umum di halaman status page.",
+        "Sepanjang tahun 2026, platform mencatat rata-rata uptime sebesar 99.95 persen, melampaui target yang ditetapkan. Total downtime terencana mencapai kurang dari empat jam per bulan, sementara downtime tidak terencana rata-rata kurang dari tiga puluh menit per bulan.",
+        "Metrik respons server juga dipublikasikan, menunjukkan waktu respons rata-rata di bawah dua ratus milidetik untuk halaman utama dan di bawah lima ratus milidetik untuk permainan yang memerlukan rendering grafis intensif. Angka-angka ini menempatkan platform di tier atas dari segi performa teknis."
+      ],
+      "list": [],
+      "ordered": [],
+      "table": null
+    }
+  ],
+  "faq": [
+    {
+      "q": "Bagaimana cara mengetahui jadwal maintenance mendatang?",
+      "a": "Jadwal maintenance diumumkan melalui email 48 jam sebelumnya, banner in-app 24 jam sebelumnya, dan tersedia di halaman status page. Anda juga dapat berlangganan notifikasi khusus maintenance."
+    },
+    {
+      "q": "Apakah saldo saya aman selama maintenance?",
+      "a": "Ya, saldo dan seluruh data akun disimpan di sistem terpisah yang tidak terpengaruh proses maintenance. Backup otomatis juga dilakukan sebelum setiap maintenance dimulai."
+    },
+    {
+      "q": "Apa yang terjadi jika saya sedang bermain saat maintenance dimulai?",
+      "a": "Sesi permainan aktif disimpan otomatis dan taruhan yang belum selesai dikembalikan ke saldo. Anda akan menerima pop-up pengingat 30 menit dan 5 menit sebelum downtime."
+    },
+    {
+      "q": "Berapa lama biasanya maintenance berlangsung?",
+      "a": "Maintenance rutin biasanya berlangsung 30-60 menit. Major upgrade yang dilakukan 1-2 kali per tahun dapat memakan waktu 2-4 jam. Estimasi durasi selalu dicantumkan dalam notifikasi."
+    },
+    {
+      "q": "Bagaimana cara melaporkan masalah setelah maintenance?",
+      "a": "Jika mengalami masalah setelah maintenance selesai, hubungi layanan pelanggan melalui live chat atau email. Sertakan detail masalah dan screenshot jika memungkinkan untuk penanganan yang lebih cepat."
+    }
+  ]
+}

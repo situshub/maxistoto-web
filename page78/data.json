@@ -1,0 +1,152 @@
+{
+  "title": "MAXISTOTO iOS iPhone 2026 — Tips Akses Optimal Safari, iPad & Perangkat Apple",
+  "description": "Panduan akses MAXISTOTO di iPhone dan iPad melalui Safari. Tips optimasi, pengaturan browser, add to home screen, dan solusi kendala di perangkat Apple.",
+  "keywords": "MAXISTOTO iOS, MAXISTOTO iPhone, MAXISTOTO iPad, akses Safari MAXISTOTO, tips Apple MAXISTOTO",
+  "h1": "MAXISTOTO — Akses Optimal di iOS: iPhone, iPad, dan Tips Safari Terbaik",
+  "subtitle": "Panduan lengkap menikmati platform favorit di seluruh ekosistem perangkat Apple",
+  "color": "#0ea5e9",
+  "font": "Sora",
+  "sections": [
+    {
+      "h2": "Kompatibilitas MAXISTOTO dengan Ekosistem Apple",
+      "h3": "Dukungan Penuh untuk iPhone dan iPad",
+      "paragraphs": [
+        "MAXISTOTO dirancang dengan kompatibilitas penuh terhadap ekosistem perangkat Apple, memastikan pengalaman bermain yang premium di iPhone maupun iPad. Platform ini memanfaatkan teknologi web terkini yang didukung oleh engine WebKit di Safari, menghasilkan performa rendering yang cepat dan visual yang tajam pada layar Retina.",
+        "Berbeda dengan ekosistem Android yang memungkinkan instalasi APK dari sumber eksternal, iOS memiliki kebijakan distribusi aplikasi yang lebih ketat. Namun hal ini bukan menjadi hambatan karena platform telah mengoptimasi versi web-nya untuk berfungsi layaknya aplikasi native melalui teknologi Progressive Web App yang didukung penuh oleh Safari.",
+        "Menurut dokumentasi Apple mengenai <a href='https://en.wikipedia.org/wiki/WebKit' target='_blank'>WebKit</a>, engine browser yang menjadi dasar Safari mendukung seluruh standar web modern termasuk HTML5, CSS3, dan JavaScript ES2024. Hal ini memastikan kompatibilitas penuh dengan seluruh fitur interaktif dan visual yang ditawarkan platform."
+      ],
+      "list": [
+        "Kompatibel dengan iPhone 8 ke atas dan semua model iPad modern",
+        "Optimasi khusus untuk layar Retina dan ProMotion",
+        "Mendukung Safari versi 15 ke atas",
+        "PWA dengan notifikasi push di iOS 16.4+",
+        "Haptic feedback untuk interaksi yang lebih imersif"
+      ],
+      "ordered": [],
+      "table": null
+    },
+    {
+      "h2": "Pengaturan Safari untuk Pengalaman Terbaik",
+      "h3": "Konfigurasi yang Direkomendasikan",
+      "paragraphs": [
+        "Beberapa pengaturan Safari perlu disesuaikan untuk mendapatkan pengalaman akses yang optimal. Pertama, pastikan fitur Block Pop-ups dinonaktifkan untuk domain platform agar notifikasi dan dialog penting tidak terblokir secara keliru. Navigasikan ke Pengaturan iPhone lalu Safari dan atur preferensi pop-up sesuai kebutuhan.",
+        "Aktifkan juga fitur JavaScript jika belum aktif, karena platform mengandalkan JavaScript untuk seluruh fungsionalitas interaktifnya. Pengaturan ini biasanya sudah aktif secara default, namun ada baiknya untuk memverifikasi terutama jika Anda pernah mengubah pengaturan Safari sebelumnya.",
+        "Untuk pengalaman visual terbaik, atur Zoom Halaman ke 100 persen dan nonaktifkan fitur Content Blockers jika Anda menggunakannya, karena beberapa content blocker dapat mengganggu tampilan atau fungsionalitas elemen tertentu di platform."
+      ],
+      "list": [],
+      "ordered": [
+        "Buka Pengaturan > Safari di iPhone/iPad",
+        "Nonaktifkan Block Pop-ups atau atur pengecualian",
+        "Pastikan JavaScript dalam keadaan aktif",
+        "Atur Page Zoom ke 100% untuk tampilan optimal",
+        "Nonaktifkan Content Blockers untuk domain platform",
+        "Aktifkan Allow Cross-Website Tracking jika diperlukan"
+      ],
+      "table": null
+    },
+    {
+      "h2": "Add to Home Screen di iPhone dan iPad",
+      "paragraphs": [
+        "Memasang shortcut platform di layar utama perangkat Apple memberikan akses instan tanpa perlu membuka Safari dan mengetik URL setiap kali. Proses instalasi sangat sederhana dan dapat diselesaikan dalam beberapa detik saja.",
+        "Buka Safari dan navigasikan ke halaman utama platform. Pastikan halaman telah dimuat sepenuhnya, kemudian ketuk ikon Share yang terletak di bagian tengah bawah toolbar Safari. Ikon ini berbentuk persegi dengan panah mengarah ke atas. Gulir daftar opsi yang muncul hingga menemukan Add to Home Screen dan ketuk opsi tersebut.",
+        "Dialog konfirmasi akan menampilkan preview ikon dan nama shortcut. Anda dapat mengedit nama sesuai keinginan lalu ketuk Add di pojok kanan atas. Ikon platform akan langsung muncul di layar utama dan dapat dipindahkan, dikelompokkan dalam folder, atau ditempatkan di dock persis seperti aplikasi native dari App Store."
+      ],
+      "list": [
+        "Shortcut berjalan dalam mode standalone fullscreen",
+        "Mendukung Face ID dan Touch ID untuk login cepat",
+        "Ikon muncul di App Library untuk pencarian mudah",
+        "Dapat ditempatkan di dock atau widget stack"
+      ],
+      "ordered": [],
+      "table": null
+    },
+    {
+      "h2": "Perbandingan Pengalaman di Berbagai Perangkat Apple",
+      "paragraphs": [
+        "Setiap perangkat Apple menawarkan pengalaman bermain yang sedikit berbeda karena perbedaan ukuran layar, kapabilitas prosesor, dan fitur perangkat keras. Tabel <a href='#perbandingan'>perbandingan</a> berikut membantu Anda memahami keunggulan dan penyesuaian di setiap perangkat.",
+        "iPad dengan layar lebih besar menjadi pilihan ideal untuk permainan yang memerlukan visual detail, sementara iPhone lebih cocok untuk sesi bermain singkat saat bepergian."
+      ],
+      "list": [],
+      "ordered": [],
+      "table": {
+        "headers": ["Perangkat", "Ukuran Layar", "Keunggulan", "Catatan"],
+        "rows": [
+          ["iPhone SE/Mini", "4.7-5.4 inci", "Portable, satu tangan", "Ideal untuk sesi singkat"],
+          ["iPhone Standard", "6.1 inci", "Keseimbangan terbaik", "Rekomendasi utama"],
+          ["iPhone Plus/Max", "6.7 inci", "Visual lebih detail", "Nyaman landscape mode"],
+          ["iPad Mini", "8.3 inci", "Portabel + layar lebar", "Cocok permainan detail"],
+          ["iPad/iPad Air", "10.9-11 inci", "Pengalaman premium", "Ideal multitasking"],
+          ["iPad Pro", "11-12.9 inci", "Performa tertinggi", "ProMotion 120Hz"]
+        ]
+      }
+    },
+    {
+      "h2": "Tips Menghemat Baterai Saat Bermain",
+      "paragraphs": [
+        "Bermain di perangkat mobile dapat mengonsumsi baterai secara signifikan, terutama untuk permainan dengan grafis intensif. Beberapa penyesuaian sederhana dapat membantu memperpanjang durasi bermain tanpa mengorbankan pengalaman secara drastis.",
+        "Kurangi kecerahan layar ke tingkat yang nyaman namun tidak berlebihan. Layar adalah komponen yang paling banyak mengonsumsi daya, dan pengurangan kecerahan sebesar dua puluh persen sudah cukup signifikan dalam menghemat baterai. Nonaktifkan fitur Always-On Display jika perangkat Anda mendukungnya.",
+        "Aktifkan Low Power Mode melalui Pengaturan atau Control Center untuk mengurangi aktivitas latar belakang yang tidak perlu. Mode ini secara otomatis mengurangi frekuensi refresh, menonaktifkan animasi sistem, dan membatasi sinkronisasi email otomatis, membebaskan sumber daya untuk aktivitas bermain Anda.",
+        "Lihat bagian <a href='#faq'>FAQ</a> untuk rekomendasi aksesori pengisian daya yang kompatibel."
+      ],
+      "list": [
+        "Turunkan kecerahan layar 20-30% dari level normal",
+        "Aktifkan Low Power Mode di Control Center",
+        "Nonaktifkan WiFi jika menggunakan data seluler, atau sebaliknya",
+        "Tutup aplikasi latar belakang yang tidak diperlukan",
+        "Gunakan mode pesawat terbang jika tidak memerlukan panggilan"
+      ],
+      "ordered": [],
+      "table": null
+    },
+    {
+      "h2": "Mengatasi Kendala Umum di Perangkat iOS",
+      "paragraphs": [
+        "Meskipun platform telah dioptimasi secara menyeluruh untuk iOS, beberapa kendala minor mungkin terjadi karena perbedaan versi sistem operasi atau pengaturan perangkat. Salah satu masalah yang paling sering dilaporkan adalah halaman yang tidak dimuat dengan sempurna setelah pembaruan iOS besar.",
+        "Solusi untuk masalah loading biasanya cukup sederhana. Bersihkan cache Safari melalui Pengaturan kemudian Safari lalu Clear History and Website Data. Perlu diperhatikan bahwa tindakan ini akan menghapus riwayat browsing dan cookie dari semua situs, sehingga Anda perlu login ulang ke platform.",
+        "Jika PWA yang sudah dipasang di home screen mengalami masalah, hapus shortcut tersebut dan pasang ulang melalui Safari. Proses ini akan menyegarkan service worker dan cache yang mungkin menyimpan data dari versi sebelumnya yang tidak lagi kompatibel."
+      ],
+      "list": [],
+      "ordered": [
+        "Bersihkan cache Safari dari Pengaturan perangkat",
+        "Restart Safari jika halaman tidak responsif",
+        "Hapus dan pasang ulang shortcut home screen",
+        "Update iOS ke versi terbaru untuk kompatibilitas optimal",
+        "Restart perangkat jika masalah persisten"
+      ],
+      "table": null
+    },
+    {
+      "h2": "Fitur Eksklusif untuk Pengguna Apple",
+      "paragraphs": [
+        "Platform memanfaatkan beberapa fitur eksklusif ekosistem Apple untuk meningkatkan pengalaman pengguna. Face ID dan Touch ID terintegrasi memungkinkan login instan yang aman tanpa perlu mengetik password. Fitur ini memanfaatkan Secure Enclave di chip Apple untuk menyimpan data biometrik secara lokal dan terenkripsi.",
+        "Haptic feedback pada iPhone memberikan respons getaran halus saat berinteraksi dengan elemen tertentu di platform, menambah dimensi taktil pada pengalaman bermain. Fitur ini memanfaatkan Taptic Engine yang tersedia di iPhone 8 ke atas untuk menghasilkan getaran yang presisi dan berbeda untuk setiap jenis interaksi.",
+        "Bagi pengguna iPad, fitur Split View memungkinkan multitasking dengan membuka platform di satu sisi layar dan aplikasi lain di sisi lainnya. Ini sangat berguna untuk membuka panduan strategi atau aplikasi catatan sambil bermain, meningkatkan efisiensi dan pengalaman bermain secara keseluruhan."
+      ],
+      "list": [],
+      "ordered": [],
+      "table": null
+    }
+  ],
+  "faq": [
+    {
+      "q": "Apakah ada aplikasi resmi di App Store?",
+      "a": "Saat ini akses utama di perangkat Apple adalah melalui Safari dengan opsi Add to Home Screen (PWA). Pengalaman yang dihasilkan setara dengan aplikasi native dari App Store."
+    },
+    {
+      "q": "Versi iOS minimum yang diperlukan?",
+      "a": "Platform kompatibel dengan iOS 15 ke atas. Untuk fitur notifikasi push PWA, diperlukan iOS 16.4 atau versi yang lebih baru."
+    },
+    {
+      "q": "Mengapa notifikasi push tidak muncul di iPhone saya?",
+      "a": "Pastikan iOS Anda versi 16.4 ke atas dan izin notifikasi untuk PWA telah diaktifkan di Pengaturan > Notifikasi. Pasang ulang shortcut home screen jika perlu."
+    },
+    {
+      "q": "Bisakah saya menggunakan browser selain Safari?",
+      "a": "Anda bisa mengakses platform melalui Chrome atau Firefox di iOS, namun untuk fitur PWA seperti add to home screen dan notifikasi push, Safari adalah satu-satunya browser yang mendukung di ekosistem Apple."
+    },
+    {
+      "q": "Bagaimana cara mengaktifkan Face ID untuk login?",
+      "a": "Setelah login manual pertama kali, platform akan menawarkan opsi untuk mengaktifkan biometric login. Ketuk Aktifkan dan konfirmasi dengan Face ID atau Touch ID untuk mengaktifkan fitur ini."
+    }
+  ]
+}

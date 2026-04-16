@@ -1,0 +1,144 @@
+{
+  "title": "MAXISTOTO Aplikasi Mobile 2026 — PWA Responsif, Add to Home Screen & Akses Cepat",
+  "description": "Panduan lengkap aplikasi mobile MAXISTOTO berbasis PWA. Cara install, add to home screen, fitur responsif, dan pengalaman bermain optimal di smartphone.",
+  "keywords": "MAXISTOTO aplikasi mobile, PWA MAXISTOTO, add to home screen MAXISTOTO, responsive MAXISTOTO, mobile gaming",
+  "h1": "MAXISTOTO — Aplikasi Mobile PWA: Responsif, Cepat, dan Mudah Diakses",
+  "subtitle": "Nikmati pengalaman bermain premium langsung dari layar smartphone tanpa download aplikasi besar",
+  "color": "#14b8a6",
+  "font": "Nunito",
+  "sections": [
+    {
+      "h2": "Teknologi PWA di Balik Aplikasi Mobile MAXISTOTO",
+      "h3": "Progressive Web App: Masa Depan Aplikasi Mobile",
+      "paragraphs": [
+        "MAXISTOTO mengadopsi teknologi Progressive Web App sebagai fondasi aplikasi mobile-nya, menawarkan pengalaman yang setara dengan aplikasi native tanpa keharusan mengunduh file berukuran besar dari toko aplikasi. Teknologi PWA menggabungkan kecepatan akses website dengan fungsionalitas aplikasi, menciptakan solusi yang efisien dan ramah penyimpanan.",
+        "Menurut dokumentasi teknis di <a href='https://en.wikipedia.org/wiki/Progressive_web_app' target='_blank'>Wikipedia tentang PWA</a>, teknologi ini memungkinkan website berfungsi layaknya aplikasi native dengan dukungan notifikasi push, akses offline terbatas, dan kemampuan dipasang di layar utama perangkat. Pendekatan ini menghilangkan hambatan yang sering ditemui pada aplikasi konvensional seperti proses download yang lama dan pembaruan manual.",
+        "Keunggulan utama PWA terletak pada efisiensi penyimpanan. Sementara aplikasi native biasanya membutuhkan ruang penyimpanan ratusan megabyte, PWA hanya memerlukan beberapa megabyte saja karena sebagian besar aset dimuat secara dinamis dari server. Hal ini sangat menguntungkan bagi pengguna smartphone dengan kapasitas penyimpanan terbatas."
+      ],
+      "list": [
+        "Ukuran instalasi sangat ringan dibanding aplikasi native",
+        "Pembaruan otomatis tanpa perlu download manual",
+        "Kompatibel dengan semua browser modern di Android dan iOS",
+        "Mendukung notifikasi push untuk info terbaru"
+      ],
+      "ordered": [],
+      "table": null
+    },
+    {
+      "h2": "Cara Add to Home Screen di Android",
+      "h3": "Panduan Langkah per Langkah",
+      "paragraphs": [
+        "Memasang PWA di layar utama Android sangat mudah dan hanya memerlukan beberapa ketukan. Buka browser Chrome di smartphone Android Anda, lalu navigasikan ke situs resmi platform. Tunggu hingga halaman termuat sepenuhnya, kemudian perhatikan banner instalasi yang muncul di bagian bawah layar.",
+        "Jika banner instalasi tidak muncul secara otomatis, ketuk ikon menu tiga titik di pojok kanan atas browser. Dari daftar opsi yang muncul, pilih Add to Home Screen atau Tambahkan ke Layar Utama. Sistem akan menampilkan dialog konfirmasi di mana Anda dapat mengedit nama shortcut sebelum mengonfirmasi pemasangan.",
+        "Setelah konfirmasi, ikon platform akan muncul di layar utama smartphone Anda seperti aplikasi biasa. Ketuk ikon tersebut untuk membuka platform dalam mode fullscreen tanpa address bar browser, memberikan pengalaman visual yang lebih imersif dan menyerupai aplikasi native."
+      ],
+      "list": [],
+      "ordered": [
+        "Buka Chrome dan akses situs resmi platform",
+        "Tunggu halaman termuat sempurna",
+        "Ketuk ikon menu tiga titik di pojok kanan atas",
+        "Pilih Add to Home Screen dari daftar opsi",
+        "Edit nama shortcut jika diinginkan lalu ketuk Add",
+        "Ikon aplikasi akan muncul di layar utama"
+      ],
+      "table": null
+    },
+    {
+      "h2": "Cara Add to Home Screen di iPhone dan iPad",
+      "paragraphs": [
+        "Pengguna perangkat Apple dapat memasang PWA melalui browser Safari yang merupakan satu-satunya browser dengan dukungan penuh PWA di ekosistem iOS. Buka Safari dan akses situs resmi platform. Setelah halaman dimuat, ketuk ikon Share yang berbentuk kotak dengan panah ke atas di bagian bawah layar.",
+        "Gulir menu share yang muncul hingga menemukan opsi Add to Home Screen. Ketuk opsi tersebut dan Anda akan melihat dialog konfirmasi dengan preview ikon dan nama shortcut. Anda dapat mengedit nama sesuai preferensi sebelum mengetuk tombol Add di pojok kanan atas untuk menyelesaikan instalasi.",
+        "PWA yang dipasang melalui Safari di iOS berjalan dalam mode standalone dengan tampilan fullscreen. Fitur seperti notifikasi push juga didukung mulai dari iOS 16.4 ke atas, memastikan pengalaman yang setara dengan pengguna Android."
+      ],
+      "list": [
+        "Gunakan Safari sebagai browser untuk instalasi PWA di iOS",
+        "Fitur notifikasi push tersedia di iOS 16.4 ke atas",
+        "Mode standalone memberikan pengalaman fullscreen",
+        "Ikon dapat dipindahkan dan dikelompokkan seperti aplikasi biasa"
+      ],
+      "ordered": [],
+      "table": null
+    },
+    {
+      "h2": "Perbandingan PWA vs Aplikasi Native vs Browser",
+      "paragraphs": [
+        "Untuk membantu member memilih metode akses yang paling sesuai, berikut adalah tabel <a href='#perbandingan'>perbandingan</a> komprehensif antara PWA, aplikasi native, dan akses langsung melalui browser biasa.",
+        "PWA menawarkan keseimbangan terbaik antara fungsionalitas dan efisiensi, menjadikannya pilihan yang direkomendasikan untuk mayoritas member."
+      ],
+      "list": [],
+      "ordered": [],
+      "table": {
+        "headers": ["Aspek", "PWA", "Aplikasi Native", "Browser Biasa"],
+        "rows": [
+          ["Ukuran Instalasi", "2-5 MB", "80-200 MB", "Tidak ada"],
+          ["Kecepatan Loading", "Cepat (cached)", "Sangat Cepat", "Sedang"],
+          ["Akses Offline", "Terbatas", "Ya", "Tidak"],
+          ["Notifikasi Push", "Ya", "Ya", "Terbatas"],
+          ["Fullscreen Mode", "Ya", "Ya", "Tidak"],
+          ["Update Otomatis", "Ya (real-time)", "Manual/Auto", "Selalu terbaru"],
+          ["Penyimpanan yang Dibutuhkan", "Minimal", "Besar", "Tidak ada"]
+        ]
+      }
+    },
+    {
+      "h2": "Fitur Responsif untuk Berbagai Ukuran Layar",
+      "paragraphs": [
+        "Desain responsif platform memastikan setiap elemen antarmuka menyesuaikan diri secara otomatis dengan ukuran layar perangkat yang digunakan. Baik di smartphone berukuran lima inci maupun tablet dua belas inci, tata letak konten akan ditampilkan secara optimal tanpa elemen yang terpotong atau terlalu kecil untuk diinteraksi.",
+        "Navigasi di perangkat mobile menggunakan bottom navigation bar yang mudah dijangkau ibu jari, menggantikan menu sidebar yang umum di tampilan desktop. Tombol-tombol utama seperti deposit, permainan, dan profil ditempatkan di area yang secara ergonomis nyaman untuk operasi satu tangan.",
+        "Permainan yang tersedia juga telah dioptimasi untuk layar sentuh. Kontrol permainan diadaptasi dari mouse click menjadi tap dan swipe gesture yang intuitif. Orientasi layar secara otomatis menyesuaikan antara portrait dan landscape tergantung pada jenis permainan yang dimainkan untuk memberikan area visual yang maksimal."
+      ],
+      "list": [],
+      "ordered": [],
+      "table": null
+    },
+    {
+      "h2": "Optimasi Performa dan Penghematan Data",
+      "paragraphs": [
+        "Platform mengimplementasikan berbagai teknik optimasi untuk memastikan performa yang mulus bahkan pada perangkat dengan spesifikasi menengah ke bawah. Lazy loading diterapkan untuk memuat gambar dan aset berat hanya saat dibutuhkan, mempercepat waktu muat halaman secara signifikan.",
+        "Teknologi service worker yang menjadi tulang punggung PWA memungkinkan caching cerdas di perangkat lokal. Aset statis seperti gambar ikon, font, dan stylesheet disimpan di cache setelah kunjungan pertama sehingga tidak perlu diunduh ulang pada kunjungan berikutnya. Hal ini menghemat kuota data sekaligus mempercepat akses.",
+        "Untuk member yang memiliki keterbatasan kuota data, tersedia opsi data saver mode yang mengurangi kualitas gambar dan menonaktifkan animasi yang tidak esensial. Mode ini dapat menghemat hingga lima puluh persen penggunaan data tanpa mengorbankan fungsionalitas inti platform. Silakan kunjungi <a href='#faq'>FAQ</a> untuk detail lebih lanjut."
+      ],
+      "list": [
+        "Lazy loading untuk gambar dan aset berat",
+        "Service worker caching untuk akses lebih cepat",
+        "Data saver mode menghemat hingga 50% kuota",
+        "Kompatibel dengan jaringan 3G ke atas"
+      ],
+      "ordered": [],
+      "table": null
+    },
+    {
+      "h2": "Keamanan Akses Mobile dan Proteksi Sesi",
+      "paragraphs": [
+        "Keamanan pada akses mobile mendapatkan perhatian khusus mengingat tingginya risiko kehilangan atau pencurian perangkat. Sesi login secara otomatis berakhir setelah periode tidak aktif selama tiga puluh menit, mencegah akses tidak sah jika perangkat ditinggalkan tanpa pengawasan.",
+        "Fitur biometric login tersedia bagi perangkat yang mendukung sidik jari atau pengenalan wajah. Dengan mengaktifkan fitur ini, member dapat login dengan cepat dan aman tanpa perlu mengetik kata sandi secara manual di layar smartphone yang rawan pengintipan.",
+        "Setiap login dari perangkat baru akan memicu verifikasi tambahan melalui email atau kode 2FA jika telah diaktifkan. Notifikasi login juga dikirimkan secara real-time sehingga member segera mengetahui jika ada upaya akses dari perangkat yang tidak dikenal."
+      ],
+      "list": [],
+      "ordered": [],
+      "table": null
+    }
+  ],
+  "faq": [
+    {
+      "q": "Apakah PWA sama amannya dengan aplikasi native?",
+      "a": "Ya, PWA menggunakan koneksi HTTPS yang terenkripsi dan menerapkan standar keamanan yang sama dengan aplikasi native. Seluruh komunikasi data dilindungi enkripsi SSL 256-bit."
+    },
+    {
+      "q": "Berapa ruang penyimpanan yang dibutuhkan PWA?",
+      "a": "PWA hanya membutuhkan sekitar 2-5 MB ruang penyimpanan, jauh lebih hemat dibandingkan aplikasi native yang biasanya memerlukan 80-200 MB."
+    },
+    {
+      "q": "Apakah PWA bisa digunakan tanpa koneksi internet?",
+      "a": "PWA menyediakan akses offline terbatas untuk halaman yang sudah pernah dikunjungi. Namun untuk bermain dan melakukan transaksi, koneksi internet diperlukan."
+    },
+    {
+      "q": "Browser apa yang direkomendasikan untuk Android?",
+      "a": "Google Chrome versi terbaru direkomendasikan untuk pengalaman PWA terbaik di Android. Firefox dan Edge juga kompatibel dengan fitur penuh."
+    },
+    {
+      "q": "Bagaimana cara mengaktifkan data saver mode?",
+      "a": "Masuk ke menu Pengaturan > Tampilan > Data Saver. Aktifkan toggle untuk mengurangi kualitas gambar dan menonaktifkan animasi non-esensial demi penghematan kuota."
+    }
+  ]
+}

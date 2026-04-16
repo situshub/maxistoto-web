@@ -1,0 +1,150 @@
+{
+  "title": "MAXISTOTO Sportsbook 2026 — Taruhan Olahraga Sepakbola, Basket & Panduan Lengkap",
+  "description": "Panduan sportsbook MAXISTOTO untuk taruhan olahraga. Pelajari cara bertaruh sepakbola, basket, jenis odds, live betting, dan strategi taruhan olahraga.",
+  "keywords": "MAXISTOTO sportsbook, taruhan olahraga MAXISTOTO, taruhan sepakbola MAXISTOTO, taruhan basket, betting olahraga",
+  "h1": "MAXISTOTO — Sportsbook: Panduan Taruhan Olahraga Sepakbola, Basket, dan Lebih",
+  "subtitle": "Panduan komprehensif memasuki dunia taruhan olahraga dengan pengetahuan dan strategi yang tepat",
+  "color": "#84cc16",
+  "font": "Manrope",
+  "sections": [
+    {
+      "h2": "Dunia Sportsbook di MAXISTOTO",
+      "h3": "Platform Taruhan Olahraga Terintegrasi",
+      "paragraphs": [
+        "MAXISTOTO menyediakan platform sportsbook terintegrasi yang memungkinkan member memasang taruhan pada berbagai cabang olahraga dari seluruh dunia. Dengan cakupan yang meliputi liga-liga utama di Eropa, Amerika, Asia, dan kompetisi internasional, member memiliki akses ke ribuan event olahraga setiap harinya.",
+        "Taruhan olahraga atau <a href='https://en.wikipedia.org/wiki/Sports_betting' target='_blank'>sports betting</a> merupakan bentuk hiburan yang menggabungkan pengetahuan tentang olahraga dengan analisis statistik dan elemen peluang. Berbeda dengan permainan kasino yang sepenuhnya berbasis keberuntungan, taruhan olahraga memberikan ruang bagi pengetahuan dan riset untuk meningkatkan kualitas keputusan.",
+        "Platform sportsbook terintegrasi dengan saldo utama member sehingga tidak diperlukan transfer dana terpisah. Member dapat beralih antara permainan kasino dan taruhan olahraga dengan mulus menggunakan saldo yang sama."
+      ],
+      "list": [
+        "Cakupan ribuan event olahraga harian",
+        "Liga utama Eropa, Amerika, dan Asia",
+        "Saldo terintegrasi dengan platform utama",
+        "Live betting dengan odds real-time",
+        "Statistik dan data pertandingan tersedia"
+      ],
+      "ordered": [],
+      "table": null
+    },
+    {
+      "h2": "Jenis Taruhan Sepakbola yang Tersedia",
+      "h3": "Dari Match Result hingga Asian Handicap",
+      "paragraphs": [
+        "Sepakbola merupakan cabang olahraga dengan variasi taruhan terluas di platform. Mulai dari taruhan paling sederhana yaitu match result (menang-seri-kalah) hingga pasar yang lebih kompleks seperti Asian Handicap, total gol, dan correct score, setiap preferensi dan tingkat keahlian terakomodasi.",
+        "Asian Handicap menjadi jenis taruhan yang sangat populer di pasar Asia karena mengeliminasi kemungkinan seri, menyederhanakan pilihan menjadi dua opsi saja. Sistem voor yang diterapkan menyeimbangkan peluang antara tim favorit dan underdog, menghasilkan odds yang lebih menarik untuk kedua sisi.",
+        "Untuk pertandingan yang sudah berjalan, fitur live betting memungkinkan pemasangan taruhan secara real-time dengan odds yang berubah dinamis mengikuti jalannya pertandingan. Kecepatan update odds dan responsivitas platform menjadi faktor kritis dalam live betting, dan infrastruktur teknis platform memastikan pengalaman yang mulus."
+      ],
+      "list": [],
+      "ordered": [
+        "Match Result: menebak hasil akhir (Menang/Seri/Kalah)",
+        "Asian Handicap: taruhan dengan voor untuk keseimbangan",
+        "Over/Under: total gol di atas atau bawah angka tertentu",
+        "Correct Score: menebak skor akhir persis",
+        "Both Teams to Score: kedua tim mencetak gol atau tidak",
+        "First Goalscorer: pencetak gol pertama pertandingan"
+      ],
+      "table": null
+    },
+    {
+      "h2": "Taruhan Basket: NBA, Liga Lokal, dan Internasional",
+      "paragraphs": [
+        "Basket menjadi cabang olahraga kedua terpopuler di platform sportsbook dengan cakupan yang meliputi NBA, EuroLeague, liga-liga domestik Asia, dan kompetisi internasional FIBA. Karakteristik basket yang high-scoring menjadikannya sangat menarik untuk pasar total poin dan taruhan handicap.",
+        "NBA sebagai liga basket paling bergengsi di dunia menawarkan variasi taruhan yang sangat luas. Selain pasar standar, tersedia juga player props yang memungkinkan taruhan pada performa individu pemain seperti total poin, rebound, atau assist yang dicetak dalam satu pertandingan.",
+        "Quarter betting atau taruhan per kuarter menjadi opsi menarik bagi member yang ingin memasang taruhan dengan durasi lebih pendek. Setiap kuarter diperlakukan sebagai event terpisah dengan odds sendiri, memberikan empat peluang taruhan dalam satu pertandingan."
+      ],
+      "list": [
+        "NBA: liga basket paling komprehensif di platform",
+        "EuroLeague dan liga domestik Eropa",
+        "Liga basket Asia termasuk IBL Indonesia",
+        "Player props untuk taruhan performa individu",
+        "Quarter betting untuk taruhan per periode"
+      ],
+      "ordered": [],
+      "table": null
+    },
+    {
+      "h2": "Memahami Jenis Odds dan Kalkulasinya",
+      "paragraphs": [
+        "Odds merepresentasikan probabilitas yang ditetapkan oleh bookmaker untuk setiap hasil dan menentukan potensi pembayaran taruhan. Platform menyediakan tiga format odds yang dapat dipilih sesuai preferensi member.",
+        "Tabel <a href='#perbandingan'>perbandingan</a> berikut menjelaskan perbedaan format dan cara menghitung potensi kemenangan dari masing-masing."
+      ],
+      "list": [],
+      "ordered": [],
+      "table": {
+        "headers": ["Format Odds", "Contoh", "Cara Baca", "Kalkulasi Profit", "Populer di"],
+        "rows": [
+          ["Desimal", "2.50", "Untuk setiap Rp1, total return Rp2.50", "Taruhan x Odds - Taruhan", "Eropa, Asia"],
+          ["Fractional", "3/2", "Profit Rp3 untuk setiap Rp2 taruhan", "Taruhan x (Numerator/Denominator)", "UK, Irlandia"],
+          ["American", "+150", "+ profit per 100, - taruhan untuk win 100", "Taruhan x (Odds/100)", "Amerika"],
+          ["Hong Kong", "1.50", "Profit per unit taruhan", "Taruhan x HK Odds", "Hong Kong, Asia"],
+          ["Malay", "0.50", "Positif = profit, negatif = taruhan", "Tergantung tanda +/-", "Malaysia, Asia"]
+        ]
+      }
+    },
+    {
+      "h2": "Live Betting: Taruhan Saat Pertandingan Berlangsung",
+      "paragraphs": [
+        "Live betting atau in-play betting menghadirkan dimensi yang sama sekali berbeda dari taruhan pre-match. Odds berubah secara real-time mengikuti dinamika pertandingan, menciptakan peluang yang tidak tersedia sebelum kick-off atau tip-off.",
+        "Keunggulan live betting adalah kemampuan untuk mengevaluasi kondisi aktual pertandingan sebelum memasang taruhan. Anda dapat mengamati formasi tim, performa pemain kunci, momentum permainan, dan faktor situasional lainnya yang tidak dapat diprediksi sebelum pertandingan dimulai.",
+        "Namun live betting juga menuntut kecepatan pengambilan keputusan dan kedisiplinan yang lebih tinggi. Odds berubah dengan cepat dan window untuk memasang taruhan pada odds tertentu sangat singkat. Pastikan koneksi internet stabil dan gunakan perangkat dengan responsivitas tinggi untuk pengalaman live betting yang optimal. Lihat <a href='#faq'>FAQ</a> untuk tips live betting."
+      ],
+      "list": [
+        "Odds berubah real-time mengikuti jalannya pertandingan",
+        "Peluang taruhan baru muncul setiap momen",
+        "Cash out tersedia untuk mengamankan profit atau meminimalkan loss",
+        "Statistik live dan visualisasi pertandingan terintegrasi"
+      ],
+      "ordered": [],
+      "table": null
+    },
+    {
+      "h2": "Strategi Dasar Taruhan Olahraga",
+      "paragraphs": [
+        "Taruhan olahraga yang bertanggung jawab memerlukan pendekatan yang terstruktur dan berbasis riset. Jangan pernah bertaruh berdasarkan emosi atau dukungan fanatik terhadap tim tertentu. Keputusan taruhan harus didasarkan pada analisis objektif terhadap data dan statistik yang tersedia.",
+        "Prinsip bankroll management yang sama berlaku untuk sportsbook. Tetapkan budget taruhan terpisah dan jangan pernah bertaruh melebihi dua hingga lima persen dari bankroll pada satu event. Diversifikasikan taruhan ke beberapa event alih-alih menaruh semua modal pada satu pertandingan.",
+        "Spesialisasi pada satu atau dua liga tertentu seringkali lebih menguntungkan daripada mencoba bertaruh di semua liga. Pengetahuan mendalam tentang tim, pemain, tren, dan dinamika kompetisi tertentu memberikan keunggulan informasi yang tidak dimiliki oleh petaruh umum."
+      ],
+      "list": [],
+      "ordered": [],
+      "table": null
+    },
+    {
+      "h2": "Olahraga Lain yang Tersedia di Sportsbook",
+      "paragraphs": [
+        "Selain sepakbola dan basket, platform sportsbook menyediakan pasar taruhan untuk puluhan cabang olahraga lainnya. Tenis menawarkan peluang taruhan sepanjang tahun dengan empat turnamen Grand Slam dan sirkuit ATP/WTA reguler. eSports yang semakin populer juga tersedia dengan cakupan game kompetitif seperti Dota 2, League of Legends, dan Counter-Strike.",
+        "Cabang olahraga lain yang tersedia meliputi bulu tangkis yang sangat populer di Indonesia, MMA dan tinju untuk penggemar olahraga pertarungan, serta balap Formula 1 dan MotoGP. Setiap cabang olahraga menyediakan variasi taruhan yang disesuaikan dengan karakteristik unik kompetisinya.",
+        "Untuk event besar seperti Piala Dunia, Olimpiade, atau final liga-liga utama, platform biasanya menyediakan pasar taruhan khusus dengan variasi yang lebih banyak dan promosi spesial yang meningkatkan pengalaman bertaruh."
+      ],
+      "list": [
+        "Tenis: Grand Slam, ATP, WTA sepanjang tahun",
+        "eSports: Dota 2, LoL, CS2, Valorant",
+        "Bulu tangkis: BWF, kompetisi internasional",
+        "MMA/Tinju: UFC, kejuaraan dunia tinju",
+        "Balap: F1, MotoGP, NASCAR"
+      ],
+      "ordered": [],
+      "table": null
+    }
+  ],
+  "faq": [
+    {
+      "q": "Berapa minimal taruhan di sportsbook?",
+      "a": "Minimal taruhan bervariasi tergantung jenis pasar dan event. Umumnya dimulai dari nominal yang sangat terjangkau untuk memudahkan member pemula memulai tanpa risiko besar."
+    },
+    {
+      "q": "Apakah bisa menggabungkan beberapa taruhan dalam satu tiket?",
+      "a": "Ya, fitur parlay atau accumulator memungkinkan Anda menggabungkan beberapa seleksi dalam satu tiket. Odds dikalikan sehingga potensi kemenangan lebih besar, namun semua seleksi harus benar."
+    },
+    {
+      "q": "Apa itu cash out dan kapan sebaiknya digunakan?",
+      "a": "Cash out memungkinkan Anda menarik taruhan sebelum event selesai. Gunakan untuk mengamankan profit ketika posisi menguntungkan atau meminimalkan kerugian saat prediksi tidak sesuai."
+    },
+    {
+      "q": "Bagaimana tips untuk live betting yang efektif?",
+      "a": "Pastikan koneksi internet stabil, fokus pada satu pertandingan pada satu waktu, manfaatkan statistik live yang tersedia, dan tetapkan batas taruhan per pertandingan sebelum memulai."
+    },
+    {
+      "q": "Apakah statistik pertandingan tersedia di platform?",
+      "a": "Ya, platform menyediakan statistik lengkap termasuk head-to-head, form terbaru, statistik liga, dan data performa pemain untuk membantu analisis sebelum memasang taruhan."
+    }
+  ]
+}

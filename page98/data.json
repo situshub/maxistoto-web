@@ -1,0 +1,147 @@
+{
+  "title": "MAXISTOTO Notifikasi 2026 — Push Notification, Email Alert & Pengaturan Lengkap",
+  "description": "Panduan notifikasi MAXISTOTO. Cara mengatur push notification, email alert, preferensi notifikasi, dan tips mengelola pemberitahuan platform secara efektif.",
+  "keywords": "MAXISTOTO notifikasi, push notification MAXISTOTO, email alert MAXISTOTO, pengaturan notifikasi, pemberitahuan platform",
+  "h1": "MAXISTOTO — Notifikasi: Push Notification, Email Alert, dan Pengaturan Lengkap",
+  "subtitle": "Tetap terinformasi dengan sistem notifikasi cerdas yang bisa disesuaikan dengan preferensi Anda",
+  "color": "#06b6d4",
+  "font": "Outfit",
+  "sections": [
+    {
+      "h2": "Sistem Notifikasi Cerdas MAXISTOTO",
+      "h3": "Informasi Tepat Waktu di Ujung Jari Anda",
+      "paragraphs": [
+        "MAXISTOTO mengimplementasikan sistem notifikasi multi-channel yang dirancang untuk memastikan member selalu mendapatkan informasi penting secara tepat waktu tanpa merasa terganggu oleh pemberitahuan yang berlebihan. Keseimbangan antara informatif dan non-intrusif menjadi prinsip utama dalam desain sistem notifikasi platform.",
+        "Konsep <a href='https://en.wikipedia.org/wiki/Push_technology' target='_blank'>push technology</a> yang menjadi dasar sistem notifikasi modern memungkinkan server mengirimkan informasi secara proaktif ke perangkat member tanpa memerlukan permintaan atau tindakan dari pihak penerima. Teknologi ini memastikan informasi kritis sampai dengan cepat bahkan saat member tidak sedang aktif membuka platform.",
+        "Sistem notifikasi platform terdiri dari tiga channel utama: push notification di perangkat mobile dan desktop, email alert untuk komunikasi resmi dan terperinci, serta notifikasi in-app yang muncul saat member sedang aktif menggunakan platform. Setiap channel memiliki fungsi dan karakteristik yang berbeda."
+      ],
+      "list": [
+        "Push notification: real-time ke perangkat mobile dan desktop",
+        "Email alert: komunikasi resmi dan detail lengkap",
+        "In-app notification: informasi saat sedang aktif di platform",
+        "Seluruh channel dapat dikustomisasi sesuai preferensi",
+        "Sistem prioritas memastikan informasi kritis selalu terkirim"
+      ],
+      "ordered": [],
+      "table": null
+    },
+    {
+      "h2": "Jenis Notifikasi yang Tersedia",
+      "h3": "Kategori dan Prioritas Pemberitahuan",
+      "paragraphs": [
+        "Notifikasi yang dikirimkan platform dikategorikan berdasarkan tingkat kepentingan dan urgensinya. Kategori ini membantu member memprioritaskan perhatian mereka dan mengatur preferensi penerimaan untuk setiap jenis notifikasi secara independen.",
+        "Berikut adalah <a href='#perbandingan'>perbandingan</a> jenis notifikasi beserta prioritas dan channel pengiriman default."
+      ],
+      "list": [],
+      "ordered": [],
+      "table": {
+        "headers": ["Jenis Notifikasi", "Prioritas", "Channel Default", "Bisa Dinonaktifkan"],
+        "rows": [
+          ["Keamanan (login baru, 2FA)", "Kritis", "Push + Email + In-app", "Tidak"],
+          ["Transaksi (deposit, withdraw)", "Tinggi", "Push + Email", "Sebagian"],
+          ["Maintenance & Downtime", "Tinggi", "Email + In-app", "Sebagian"],
+          ["Promosi & Bonus", "Sedang", "Email + In-app", "Ya"],
+          ["Game Baru & Update", "Sedang", "Push + In-app", "Ya"],
+          ["Newsletter & Tips", "Rendah", "Email", "Ya"],
+          ["Turnamen & Event", "Sedang", "Push + Email", "Ya"]
+        ]
+      }
+    },
+    {
+      "h2": "Cara Mengatur Push Notification",
+      "paragraphs": [
+        "Push notification memberikan informasi real-time langsung ke perangkat Anda bahkan saat browser atau aplikasi tidak sedang terbuka. Untuk mengaktifkan push notification, Anda perlu memberikan izin melalui dialog yang muncul saat pertama kali mengunjungi platform atau melalui pengaturan browser.",
+        "Di perangkat Android, push notification berfungsi melalui browser Chrome atau melalui PWA yang sudah dipasang di home screen. Notifikasi akan muncul di notification tray perangkat seperti notifikasi dari aplikasi native lainnya, lengkap dengan ikon platform dan ringkasan konten.",
+        "Di perangkat iOS dengan versi 16.4 ke atas, push notification didukung untuk PWA yang sudah di-add to home screen melalui Safari. Untuk versi iOS yang lebih lama, email alert menjadi alternatif utama untuk menerima informasi penting secara tepat waktu."
+      ],
+      "list": [],
+      "ordered": [
+        "Buka platform melalui browser atau PWA",
+        "Saat muncul dialog izin notifikasi, pilih Allow",
+        "Jika dialog terlewat, atur melalui pengaturan browser",
+        "Masuk ke menu Pengaturan > Notifikasi di platform",
+        "Aktifkan atau nonaktifkan kategori sesuai preferensi",
+        "Test notifikasi untuk memastikan berfungsi"
+      ],
+      "table": null
+    },
+    {
+      "h2": "Mengkonfigurasi Email Alert",
+      "paragraphs": [
+        "Email alert menyediakan informasi yang lebih detail dan terstruktur dibandingkan push notification. Setiap email dirancang dengan format yang jelas dan mudah dibaca, menyertakan seluruh informasi relevan tanpa perlu mengunjungi platform untuk detail lebih lanjut.",
+        "Alamat email yang digunakan untuk menerima alert adalah email yang terdaftar di akun platform. Pastikan email tersebut aktif dan diperiksa secara rutin agar tidak melewatkan informasi penting, terutama notifikasi keamanan yang tidak dapat dinonaktifkan.",
+        "Untuk menghindari email alert masuk ke folder spam, tambahkan alamat pengirim platform ke daftar kontak atau whitelist di penyedia email Anda. Jika menggunakan Gmail, tandai email pertama dari platform sebagai not spam untuk memastikan email selanjutnya masuk ke inbox utama. Silakan kunjungi <a href='#faq'>FAQ</a> untuk troubleshooting email."
+      ],
+      "list": [
+        "Email transaksional terkirim otomatis untuk setiap aktivitas akun",
+        "Email promosi dapat diaktifkan atau dinonaktifkan",
+        "Format responsif yang nyaman dibaca di semua perangkat",
+        "Tautan langsung ke halaman terkait untuk tindakan cepat",
+        "Unsubscribe link tersedia di setiap email promosi"
+      ],
+      "ordered": [],
+      "table": null
+    },
+    {
+      "h2": "Notifikasi In-App dan Dashboard Pemberitahuan",
+      "paragraphs": [
+        "Notifikasi in-app muncul dalam berbagai format saat member sedang aktif menggunakan platform. Banner notifikasi di bagian atas halaman menampilkan informasi penting yang perlu segera diperhatikan seperti maintenance mendatang atau promosi terbatas waktu.",
+        "Bell icon atau ikon lonceng di header platform berfungsi sebagai pusat notifikasi. Mengkliknya akan menampilkan daftar seluruh notifikasi terbaru yang diurutkan secara kronologis. Badge angka menunjukkan jumlah notifikasi yang belum dibaca, memberikan indikasi visual apakah ada informasi baru yang perlu diperhatikan.",
+        "Toast notification yang muncul secara singkat di sudut layar digunakan untuk konfirmasi aksi seperti deposit berhasil, taruhan terpasang, atau perubahan pengaturan tersimpan. Notifikasi jenis ini bersifat sementara dan menghilang secara otomatis setelah beberapa detik tanpa memerlukan interaksi dari pengguna."
+      ],
+      "list": [],
+      "ordered": [],
+      "table": null
+    },
+    {
+      "h2": "Mengelola Preferensi Notifikasi",
+      "paragraphs": [
+        "Halaman pengaturan notifikasi memberikan kontrol granular atas setiap jenis dan channel pemberitahuan. Member dapat mengaktifkan atau menonaktifkan setiap kategori notifikasi secara independen untuk setiap channel, menciptakan konfigurasi yang benar-benar personal.",
+        "Untuk member yang menginginkan pengalaman minimalis, opsi Do Not Disturb tersedia untuk mematikan seluruh notifikasi non-kritis selama periode waktu yang ditentukan. Hanya notifikasi keamanan kritis yang tetap dikirimkan selama mode ini aktif untuk memastikan keamanan akun.",
+        "Pengaturan jadwal notifikasi juga tersedia bagi member yang ingin membatasi waktu penerimaan push notification. Misalnya, Anda dapat mengatur agar push notification hanya dikirim antara pukul 08:00 hingga 22:00, menghindari gangguan di jam tidur."
+      ],
+      "list": [
+        "Kontrol independen per kategori dan per channel",
+        "Mode Do Not Disturb untuk ketenangan tanpa gangguan",
+        "Jadwal pengiriman notifikasi yang dapat dikustomisasi",
+        "Notifikasi keamanan tidak dapat dinonaktifkan",
+        "Pengaturan dapat diubah kapan saja dari menu profil"
+      ],
+      "ordered": [],
+      "table": null
+    },
+    {
+      "h2": "Keamanan dan Privasi dalam Sistem Notifikasi",
+      "paragraphs": [
+        "Seluruh notifikasi dikirimkan melalui channel yang terenkripsi untuk memastikan konten tidak dapat diintercept oleh pihak yang tidak berwenang. Informasi sensitif seperti saldo akun atau detail transaksi tidak pernah disertakan secara lengkap dalam push notification untuk mencegah kebocoran data jika perangkat jatuh ke tangan yang salah.",
+        "Platform tidak pernah meminta informasi login, kata sandi, atau data finansial melalui notifikasi atau email. Jika Anda menerima pesan yang mengatasnamakan platform dan meminta informasi sensitif, abaikan dan laporkan sebagai upaya phishing kepada tim keamanan.",
+        "Setiap email resmi dari platform dilengkapi dengan tanda tangan digital yang dapat diverifikasi. Periksa alamat pengirim dengan teliti dan pastikan berasal dari domain resmi platform. Tautan dalam email selalu mengarah ke domain resmi, bukan ke situs pihak ketiga."
+      ],
+      "list": [],
+      "ordered": [],
+      "table": null
+    }
+  ],
+  "faq": [
+    {
+      "q": "Mengapa push notification tidak muncul di perangkat saya?",
+      "a": "Pastikan izin notifikasi sudah diberikan di pengaturan browser atau perangkat. Untuk iOS, push notification memerlukan iOS 16.4+ dan PWA yang sudah di-add to home screen."
+    },
+    {
+      "q": "Bisakah saya menonaktifkan semua notifikasi?",
+      "a": "Anda dapat menonaktifkan sebagian besar notifikasi kecuali notifikasi keamanan kritis seperti login dari perangkat baru atau perubahan password yang tidak dapat dinonaktifkan demi keamanan akun."
+    },
+    {
+      "q": "Email alert masuk ke folder spam, bagaimana mengatasinya?",
+      "a": "Tambahkan alamat pengirim platform ke daftar kontak atau whitelist di penyedia email Anda. Di Gmail, tandai email dari platform sebagai not spam agar email berikutnya masuk ke inbox."
+    },
+    {
+      "q": "Apakah platform pernah meminta password melalui notifikasi?",
+      "a": "Tidak pernah. Platform tidak akan meminta password, OTP, atau data finansial melalui notifikasi atau email. Jika menerima pesan semacam itu, abaikan dan laporkan sebagai phishing."
+    },
+    {
+      "q": "Bagaimana cara mengaktifkan Do Not Disturb?",
+      "a": "Masuk ke Pengaturan > Notifikasi > Do Not Disturb. Aktifkan toggle dan atur periode waktu yang diinginkan. Hanya notifikasi keamanan kritis yang tetap aktif selama mode ini."
+    }
+  ]
+}
